@@ -1,0 +1,330 @@
+/* Global styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top left, #2a2c3d 0, #050712 45%, #000 100%);
+  color: #f8f9fa;
+}
+
+.page-with-navbar {
+  min-height: 100vh;
+}
+
+.section-padding {
+  padding: 5rem 0;
+}
+
+.section-padding-top {
+  padding-top: 7.5rem;
+  padding-bottom: 4rem;
+}
+
+.section-title {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.glassy-nav {
+  background: rgba(5, 7, 18, 0.9);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.navbar-brand {
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.brand-pill {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff8ea3, #ffbf6b);
+  box-shadow: 0 0 24px rgba(248, 113, 113, 0.65);
+}
+
+.nav-link {
+  font-size: 0.9rem;
+}
+
+.nav-link.active {
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0.25rem;
+  right: 0.25rem;
+  bottom: 0.2rem;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff7eb3, #ffbf6b);
+}
+
+/* Hero */
+.hero-section {
+  padding-top: 7.5rem;
+  padding-bottom: 4rem;
+}
+
+.hero-title {
+  line-height: 1.1;
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, #ff7eb3, #ffbf6b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-btn {
+  background-image: linear-gradient(135deg, #ff7eb3, #ffbf6b);
+  border: none;
+  color: #111827;
+}
+
+.gradient-btn:hover {
+  filter: brightness(1.05);
+  color: #020617;
+}
+
+.soft-badge {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.rating-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.175rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  font-size: 0.75rem;
+}
+
+/* Hero imagery layout */
+.hero-images {
+  min-height: 320px;
+}
+
+.hero-card {
+  position: absolute;
+  overflow: hidden;
+}
+
+.hero-card img {
+  object-fit: cover;
+}
+
+.main-card {
+  inset: 0 0 0 10%;
+  border-radius: 1.5rem;
+}
+
+.mini-card-1 {
+  width: 45%;
+  top: 6%;
+  right: -4%;
+  border-radius: 1rem;
+}
+
+.mini-card-2 {
+  width: 38%;
+  bottom: 0;
+  left: -4%;
+  border-radius: 1rem;
+}
+
+.floating-stat-card {
+  position: absolute;
+  right: 4%;
+  bottom: 8%;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.6);
+}
+
+/* Feature cards */
+.feature-card {
+  padding: 1.5rem 1.6rem;
+  border-radius: 1.25rem;
+  background: radial-gradient(circle at top left, rgba(148, 163, 184, 0.07), transparent),
+    rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.feature-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+/* Collections */
+.collection-card {
+  padding: 1.3rem 1.3rem 1.25rem;
+  border-radius: 1.5rem;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.collection-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(248, 250, 252, 0.75);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+}
+
+.text-bg-primary-soft {
+  background: rgba(59, 130, 246, 0.18);
+  color: #bfdbfe;
+}
+
+.btn-light-soft {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: #e5e7eb;
+}
+
+.btn-light-soft:hover {
+  background: rgba(15, 23, 42, 1);
+  color: #ffffff;
+}
+
+/* Testimonials */
+.testimonial-card {
+  padding: 1.6rem 1.6rem 1.4rem;
+  border-radius: 1.5rem;
+  background: radial-gradient(circle at top right, rgba(251, 113, 133, 0.1), transparent),
+    rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+/* CTA card */
+.cta-card {
+  padding: 2rem 2rem;
+  border-radius: 1.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+}
+
+.gradient-surface {
+  background: radial-gradient(circle at top left, rgba(248, 113, 113, 0.25), transparent 55%),
+    radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.25), transparent 55%),
+    linear-gradient(135deg, #020617, #020617);
+}
+
+/* Gifts page */
+.gift-card {
+  border-radius: 1.5rem;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.gift-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  max-height: 220px;
+}
+
+.gift-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.gift-card:hover .gift-img {
+  transform: scale(1.05);
+}
+
+.gift-tag {
+  position: absolute;
+  bottom: 0.85rem;
+  left: 0.9rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  font-size: 0.7rem;
+}
+
+.gift-body {
+  padding: 1.15rem 1.3rem 1.3rem;
+}
+
+.active-filter {
+  border-color: rgba(248, 250, 252, 0.8) !important;
+}
+
+/* About page */
+.about-image-wrapper {
+  position: relative;
+  border-radius: 1.75rem;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+}
+
+.about-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Utilities */
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Responsive tweaks */
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding-top: 6.5rem;
+  }
+
+  .hero-images {
+    min-height: 260px;
+    margin-top: 1.5rem;
+  }
+
+  .floating-stat-card {
+    right: 6%;
+    bottom: 10%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-padding {
+    padding: 3.5rem 0;
+  }
+
+  .section-padding-top {
+    padding-top: 6.5rem;
+  }
+
+  .cta-card {
+    padding: 1.5rem 1.4rem;
+  }
+}
+

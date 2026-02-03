@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giftly – About</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="bg-dark text-white page-with-navbar">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark glassy-nav fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+          <span class="brand-pill me-2"></span>
+          Giftly
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="plan-gift.html">Plan a gift</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="about.html">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container section-padding-top">
+      <section class="mb-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <h1 class="section-title mb-3">Built for modern gifters</h1>
+            <p class="text-white-50">
+              Giftly started with a simple idea: make gifting feel as smooth and delightful
+              as using your favorite SaaS product. We blend design, technology, and human
+              warmth to create gifting experiences that actually feel personal.
+            </p>
+            <p class="text-white-50">
+              From curated boxes to corporate gifting programs, our mission is to remove
+              the stress and guesswork from gifting – so you can focus on the moments that
+              matter.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-image-wrapper">
+              <img
+                src="assets/about.avif"
+                alt="Team preparing gifts"
+                class="about-img"
+              />
+              <div class="floating-stat-card shadow-sm">
+                <p class="mb-1 small text-white-50">Since launch</p>
+                <h4 class="mb-0">25k+ gifts delivered</h4>
+                <p class="mb-0 small text-success">Across 40+ cities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="feature-card h-100">
+              <h5>Why people choose Giftly</h5>
+              <p class="text-white-50 small mb-0">
+                We obsess over details – from the texture of our ribbons to the tone of
+                our handwritten notes. Every box is packed like a story.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card h-100">
+              <h5>Ethical & thoughtful</h5>
+              <p class="text-white-50 small mb-0">
+                We prioritize local makers, ethical sourcing, and sustainable materials
+                wherever possible, without compromising on experience.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card h-100">
+              <h5>For individuals & teams</h5>
+              <p class="text-white-50 small mb-0">
+                Whether you’re sending one birthday gift or 500 onboarding kits, our flows
+                are designed to scale with you.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <div class="cta-card gradient-surface text-center text-md-start">
+          <div class="row align-items-center g-4">
+            <div class="col-md-8">
+              <h2 class="mb-2">Need help with a bigger gifting project?</h2>
+              <p class="mb-0 text-white-50">
+                Tell us about your event, team, or campaign – we’ll curate options for you.
+              </p>
+            </div>
+            <div class="col-md-4 text-md-end">
+              <a href="mailto:hello@giftly.fake" class="btn btn-dark btn-lg px-4">
+                Talk to our team
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-top border-light-subtle border-opacity-25 py-4 small mt-4">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <span class="text-white-50">
+          © <span id="year"></span> Giftly. Crafted for modern gifting.
+        </span>
+        <div class="d-flex gap-3 text-white-50">
+          <a href="plan-gift.html" class="text-white-50 text-decoration-none">Plan a gift</a>
+          <a href="index.html" class="text-white-50 text-decoration-none">Home</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Giftly – Plan a Gift</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="bg-dark text-white page-with-navbar">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark glassy-nav fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+          <span class="brand-pill me-2"></span>
+          Giftly
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="plan-gift.html">Plan a gift</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container section-padding-top">
+      <section class="mb-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <h1 class="section-title mb-2">Tell us about the gift</h1>
+            <p class="text-white-50 mb-0">
+              Use this quick form to share the occasion, budget, and the person you’re
+              gifting. We’ll suggest the best boxes from our collections.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-image-wrapper">
+              <img
+                src="assets/plan.avif"
+                alt="Team preparing gifts"
+                class="about-img"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bootstrap-style form -->
+      <section class="mb-5">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <form class="feature-card">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="yourName" class="form-label">Your name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="yourName"
+                    placeholder="e.g. Ananya Singh"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label for="yourEmail" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="yourEmail"
+                    placeholder="you@example.com"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label for="giftFor" class="form-label">Who is this for?</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="giftFor"
+                    placeholder="Friend, partner, team, client..."
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label for="occasion" class="form-label">Occasion</label>
+                  <select id="occasion" class="form-select">
+                    <option selected>Choose...</option>
+                    <option>Birthday</option>
+                    <option>Anniversary</option>
+                    <option>Corporate / Team</option>
+                    <option>Thank you</option>
+                    <option>Just because</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="date" class="form-label">Date you need it by</label>
+                  <input type="date" class="form-control" id="date" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Budget range</label>
+                  <div class="input-group">
+                    <span class="input-group-text">$</span>
+                    <input
+                      type="number"
+                      class="form-control"
+                      placeholder="Min"
+                      aria-label="Minimum budget"
+                    />
+                    <span class="input-group-text">to</span>
+                    <input
+                      type="number"
+                      class="form-control"
+                      placeholder="Max"
+                      aria-label="Maximum budget"
+                    />
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="preferences" class="form-label">
+                    Any preferences or vibe?
+                  </label>
+                  <textarea
+                    class="form-control"
+                    id="preferences"
+                    rows="4"
+                    placeholder="Colors they like, things they enjoy, what to avoid..."
+                  ></textarea>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Extras</label>
+                  <div class="row g-2">
+                    <div class="col-md-4">
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          value=""
+                          id="handwrittenNote"
+                          checked
+                        />
+                        <label class="form-check-label" for="handwrittenNote">
+                          Include handwritten note
+                        </label>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          value=""
+                          id="ecoPacking"
+                        />
+                        <label class="form-check-label" for="ecoPacking">
+                          Eco-friendly packing
+                        </label>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          value=""
+                          id="priorityShipping"
+                        />
+                        <label class="form-check-label" for="priorityShipping">
+                          Priority shipping
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary gradient-btn px-4">
+                    Submit request
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="col-lg-4">
+            <div class="testimonial-card h-100">
+              <p class="mb-3 text-white-50">
+                “We used the form to plan gifts for 40+ team members. Giftly came back with
+                beautiful, on-budget options in less than a day.”
+              </p>
+              <div class="d-flex align-items-center justify-content-between">
+                <div>
+                  <h6 class="mb-0">Karan Rao</h6>
+                  <small class="text-white-50">People Ops, SaaS startup</small>
+                </div>
+                <span class="rating-pill">★ 4.9</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-top border-light-subtle border-opacity-25 py-4 small mt-4">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <span class="text-white-50">
+          © <span id="year"></span> Giftly. Crafted for modern gifting.
+        </span>
+        <div class="d-flex gap-3 text-white-50">
+          <a href="about.html" class="text-white-50 text-decoration-none">About</a>
+          <a href="index.html" class="text-white-50 text-decoration-none">Home</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
